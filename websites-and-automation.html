@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Una Wirkebau helps small businesses and professional practices improve websites, simplify appointment requests and follow up with clients. Request an introductory call.">
+  <meta name="theme-color" content="#24363d">
+  <title>Websites &amp; Automation | Wirkebau Consulting</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Libre+Caslon+Display&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    @media (min-width:901px) and (max-width:1040px){.site-nav{gap:18px}.site-nav a{letter-spacing:.08em}}
+  </style>
+  <style>
+    .site-nav a[aria-current]{text-decoration:underline;text-decoration-color:#e7c98f;text-underline-offset:8px}
+    :focus-visible{outline:3px solid currentColor;outline-offset:5px}
+    .lead{color:white;background:linear-gradient(90deg,rgba(15,31,39,.93),rgba(15,31,39,.77) 46%,rgba(15,31,39,.24) 90%),linear-gradient(180deg,rgba(15,31,39,.67),transparent 32%),var(--slate) url("assets/flagstaff-road.jpg") center 63%/cover no-repeat;padding:clamp(148px,12vw,205px) 7vw clamp(72px,7vw,125px)}
+    .lead .kicker,.invite .kicker{color:#f1cd8a}
+    .lead h1{max-width:13em;font-size:clamp(3.4rem,6.2vw,7rem);line-height:1.04}
+    .lead .intro{max-width:37em;margin:24px 0 32px;font-size:clamp(1.06rem,1.36vw,1.29rem);line-height:1.62}
+    .lead .phone-note{font-size:.96rem;line-height:1.5;margin:20px 0 0;color:white}
+    .lead .link{margin-left:26px;text-decoration:underline;text-underline-offset:6px;font-size:1rem}
+    .pair{display:grid;grid-template-columns: .92fr 1.08fr;gap:8vw;padding:clamp(68px,7vw,118px) 7vw}
+    .pair h2,.invite h2{font-size:clamp(2.55rem,4.65vw,5.5rem);margin:0 0 22px;line-height:1.06}
+    .pair .kicker{color:#825c21}
+    .pair p:not(.kicker){color:var(--muted);margin:0 0 18px;max-width:38em}
+    .checks{border-top:1px solid var(--line)}
+    .checks label{display:flex;gap:18px;cursor:pointer;align-items:flex-start;padding:20px 0;border-bottom:1px solid var(--line);line-height:1.55}
+    .checks input{accent-color:#32565d;flex:none;width:21px;height:21px;margin:4px 0 0;cursor:pointer}
+    .checks small{display:block;color:var(--muted);font-size:.95rem;margin-top:6px}
+    #advice{display:block;margin-top:20px;font-size:1rem;color:var(--slate);font-weight:600;line-height:1.5}
+    .work{background:var(--ivory)}
+    .work details{border-top:1px solid #c9bfaf}
+    .work details:last-child{border-bottom:1px solid #c9bfaf}
+    .work summary{cursor:pointer;display:flex;align-items:center;gap:14px;list-style:none;font-size:1.12rem;font-weight:600;padding:22px 0;line-height:1.45}
+    summary::-webkit-details-marker{display:none}
+    summary::after{content:"+";font-size:24px;font-weight:400;line-height:1;margin-left:auto}
+    details[open] summary::after{content:"−"}
+    .work details p{font-size:1rem}
+    .work .example{font-weight:600;color:var(--slate)}
+    .invite{display:grid;align-items:center;grid-template-columns:minmax(215px,.64fr) 1.36fr;gap:7vw;padding:clamp(55px,7vw,120px) 10vw;background:var(--slate);color:white}
+    .invite img{width:100%;max-width:390px;justify-self:end;aspect-ratio:4/5;object-fit:cover;object-position:50% 25%}
+    .invite .copy{max-width:36em;margin:0 0 23px}
+    .direct{display:flex;flex-wrap:wrap;gap:8px 25px;margin-top:20px;font-size:1rem}
+    #copy-number{color:inherit;font:inherit;border:0;padding:0;background:transparent;text-decoration:underline;text-underline-offset:5px;cursor:pointer}
+    .invite .fine{font-size:.85rem;color:#dae1df;margin:18px 0 0}
+    @media(max-width:980px){.pair{gap:5vw}.invite{padding:65px 7vw}.lead{background-position:55% 58%}}
+    @media(max-width:760px){
+      .pair,.invite{grid-template-columns:1fr;gap:22px;padding:58px 6vw}
+      .lead{padding:122px 6vw 64px;background-image:linear-gradient(90deg,rgba(14,32,40,.89),rgba(14,32,40,.54)),url("assets/flagstaff-road.jpg")}
+      .lead h1{font-size:clamp(2.65rem,8.6vw,4.2rem)}
+      .lead .link{display:block;margin:22px 0 0}
+      .invite img{width:120px;height:120px;border-radius:50%;justify-self:start;object-position:center 28%}
+      .kicker{letter-spacing:.13em}
+      .button{padding:14px 15px;font-size:.77rem}
+    }
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <a class="brand" href="./#top" aria-label="Wirkebau Consulting home">
+      <span class="brand-mark" aria-hidden="true">W</span>
+      <span class="brand-lockup">
+        <span class="brand-word">WIRKEBAU</span>
+        <span class="brand-subword">CONSULTING</span>
+      </span>
+    </a>
+    <button class="menu-button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+      <a href="./#story">The Story</a>
+      <a href="./#impact">Impact</a>
+      <a href="./#communities">Communities</a>
+      <a href="websites-and-automation.html" aria-current="page">Websites &amp; Automation</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="lead" aria-labelledby="page-title">
+      <p class="kicker">Websites &amp; automation</p>
+      <h1 id="page-title">What happens after<br>a client clicks “Contact”?</h1>
+      <p class="intro">When a client reaches out on Friday evening, I can help your website send a clear reply right away and remind the right person on your team to follow up Monday morning.</p>
+      <a class="button button-gold" href="sms:+12064757005?body=Hi%20Una%21%20I%27d%20like%20to%20set%20up%20an%20intro%20call%20about%20my%20website%20and%20automation.%20My%20name%20and%20business%3A%20__.%20Two%20good%20times%20to%20talk%3A%20__%20or%20__.">Text me for an intro call</a>
+      <a class="link" href="#check">Try the website check ↓</a>
+      <p class="phone-note">Text (206) 475-7005 with two times that work for you.</p>
+    </section>
+    <section class="pair" id="check" aria-labelledby="check-title">
+      <div>
+        <p class="kicker">A two-minute website check</p>
+        <h2 id="check-title">Try it as a new client.</h2>
+        <p>Open your website on your phone. Choose a service and walk through the steps to request an appointment. Check off each thing you can do easily.</p>
+        <p>Ask a colleague to try it, too. The first place they pause is a good place to start.</p>
+      </div>
+      <div class="checks">
+        <label><input type="checkbox"><span><strong>I can tell what you offer and who it’s for.</strong><small>Use the words clients use when they call. Put the service and location near the top of the page.</small></span></label>
+        <label><input type="checkbox"><span><strong>I can take the next step with one tap.</strong><small>Put a specific action like “Request a consultation” beside the service it belongs to. Make the phone number tappable.</small></span></label>
+        <label><input type="checkbox"><span><strong>I know whether I have an appointment.</strong><small>Distinguish a request from a confirmed booking. Say who will follow up, how and when.</small></span></label>
+        <label><input type="checkbox"><span><strong>I know what to do if plans change.</strong><small>Include a rescheduling link or a direct phone number in the confirmation so clients can give you notice.</small></span></label>
+        <output id="advice" aria-live="polite"></output>
+      </div>
+    </section>
+    <section class="pair work" aria-labelledby="work-title">
+      <div>
+        <p class="kicker">How I can help</p>
+        <h2 id="work-title">Start with the calls your team answers every day.</h2>
+        <p>I design and update small business websites and set up routine follow-up in the tools your team uses. I start by asking your staff which questions they answer repeatedly and where requests get delayed.</p>
+        <p>We choose one change, test it together and decide what to measure, such as fewer repeat calls or a shorter wait for a reply.</p>
+      </div>
+      <div>
+        <details open>
+          <summary>Make the first visit easier</summary>
+          <p><span class="example">At a dental office,</span> a new patient may have to call just to find out when to complete forms. I can bring the booking instructions, directions and link to the practice’s secure portal together on one mobile-friendly page.</p>
+        </details>
+        <details>
+          <summary>Give after-hours inquiries an owner</summary>
+          <p><span class="example">At a law firm,</span> a short consultation request can trigger an acknowledgment with the office’s reply window and create a task for the person who reviews new inquiries. Staff keep control of conflict checks and scheduling.</p>
+        </details>
+        <details>
+          <summary>Fill openings when schedules change</summary>
+          <p><span class="example">At a chiropractic practice,</span> a reminder sent before the cancellation deadline gives patients time to reschedule. I can check whether your appointment software can alert staff to offer the opening to someone on the waitlist.</p>
+        </details>
+        <details>
+          <summary>Follow up on outstanding estimates</summary>
+          <p><span class="example">For a local contractor,</span> an estimate can trigger a reminder to check in with the homeowner. Once the homeowner accepts or declines, the reminders stop.</p>
+        </details>
+      </div>
+    </section>
+    <section class="invite" id="contact" aria-labelledby="call-title">
+      <img src="assets/una-wirkebau.jpeg" alt="Una Wirkebau" loading="lazy">
+      <div>
+        <p class="kicker">An introduction with Una Wirkebau</p>
+        <h2 id="call-title">What would you like to make easier?</h2>
+        <p class="copy">Text me your name, business and two times that work for you. I’ll reply by text to confirm a time for our introductory call.</p>
+        <a class="button button-gold" href="sms:+12064757005?body=Hi%20Una%21%20I%27d%20like%20to%20set%20up%20an%20intro%20call%20about%20my%20website%20and%20automation.%20My%20name%20and%20business%3A%20__.%20Two%20good%20times%20to%20talk%3A%20__%20or%20__.">Text me to set up a call</a>
+        <div class="direct"><span>Text (206) 475-7005</span><button type="button" id="copy-number">Copy number</button><span id="copied" role="status"></span></div>
+        <p class="fine">Please leave patient, client and case details out of your text.</p>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="footer-lockup" aria-label="Wirkebau Consulting">
+      <span class="footer-mark">W</span>
+      <span><strong>WIRKEBAU</strong><small>CONSULTING</small></span>
+    </div>
+    <p>Building partnerships. Strengthening communities. Delivering results.</p>
+    <p>© <span id="year"></span> Wirkebau Consulting</p>
+  </footer>
+
+  <script>
+    const button = document.querySelector('.menu-button');
+    const nav = document.querySelector('.site-nav');
+    button.addEventListener('click', () => {
+      const open = button.getAttribute('aria-expanded') === 'true';
+      button.setAttribute('aria-expanded', String(!open));
+      nav.classList.toggle('open');
+    });
+    document.querySelectorAll('.site-nav a').forEach(link => link.addEventListener('click', () => {
+      nav.classList.remove('open');
+      button.setAttribute('aria-expanded', 'false');
+    }));
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const appleMobile = /iPhone|iPad|iPod/.test(navigator.userAgent) ||
+      (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+    if (appleMobile) {
+      document.querySelectorAll('a[href^="sms:"]').forEach(link => {
+        link.href = link.getAttribute('href').replace('?body=', '&body=');
+      });
+    }
+    document.getElementById('copy-number').addEventListener('click', async () => {
+      const result = document.getElementById('copied');
+      try {
+        await navigator.clipboard.writeText('+12064757005');
+        result.textContent = 'Number copied.';
+      } catch {
+        result.textContent = 'Select the number above to copy it.';
+      }
+    });
+    const items = [...document.querySelectorAll('.checks input')];
+    const tips = [
+      'Start with a one-sentence description of what you do and where you work.',
+      'Add a direct action to the page clients visit most often.',
+      'Write a short acknowledgment that sets a realistic reply time.',
+      'Add a way to reschedule to your appointment confirmation.'
+    ];
+    function updateCheck() {
+      const next = items.findIndex(item => !item.checked);
+      const count = items.filter(item => item.checked).length;
+      document.getElementById('advice').textContent = count + ' of 4 checked. ' +
+        (next === -1 ? 'Next, ask your team who checks for unanswered requests at the end of the day.' : tips[next]);
+    }
+    items.forEach(item => item.addEventListener('change',updateCheck));
+    updateCheck();
+  </script>
+</body>
+</html>
